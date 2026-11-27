@@ -1,5 +1,5 @@
 <script setup>
-import { courses } from "../course";
+import { courses } from "../data/course";
 </script>
 <template>
     <section>
@@ -14,7 +14,7 @@ import { courses } from "../course";
                 :to="`/cours/${course.id}`"
                 class="course-card"
             >
-                <div class="course-icon">📚</div>
+                <div class="course-icon">{{ course.emoji }}</div>
                 <h3>{{ course.name }}</h3>
                 <p>Enseignant : {{ course.teacher }}</p>
                 <p>Jour : {{ course.day }}</p>

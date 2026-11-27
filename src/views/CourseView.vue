@@ -1,7 +1,7 @@
 <script setup>
 import { computed } from "vue";
 import { useRoute } from "vue-router";
-import { courses } from "../course";
+import { courses } from "../data/course";
 // Récupérer l'URL actuelle
 const route = useRoute();
 // Récupérer l'identifiant dans l'URL

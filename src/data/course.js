@@ -7,6 +7,7 @@ export const courses = [
         time: "08h15 - 10h00",
         room: "Salle 204",
         description: "Introduction à HTML, CSS et JavaScript.",
+        emoji: "🔥",
         assessments: [
             {
                 name: "Examen HTML / CSS",
@@ -28,6 +29,7 @@ export const courses = [
         time: "10h15 - 12h00",
         room: "Salle 105",
         description: "Conception et manipulation de bases de données.",
+        emoji: "🦄",
         assessments: [
             {
                 name: "Test SQL",
@@ -44,6 +46,7 @@ export const courses = [
         time: "13h15 - 15h00",
         room: "Laboratoire 2",
         description: "Découverte des réseaux informatiques.",
+        emoji: "😼",
         assessments: [
             {
                 name: "Évaluation TCP/IP",
